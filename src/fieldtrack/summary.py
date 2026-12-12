@@ -69,7 +69,7 @@ def field_summary(df: pd.DataFrame, implement_width_m: float | None = None, max_
     d = d[d["field_id"] > 0]
     g = d.groupby("field_id")
     out = pd.DataFrame({
-        "size_ha": g.apply(lambda f: hull_area_ha(f["lat"].to_numpy(), f["lon"].to_numpy()), include_groups=False),
+        "size_ha": pd.Series({fid: hull_area_ha(f["lat"].to_numpy(), f["lon"].to_numpy()) for fid, f in g}),
         "worked_ha": (d[d["moving"]].groupby("field_id")["_km"].sum() * 1000 * implement_width_m / 1e4
                       if implement_width_m else np.nan),
         "hours": g["_h"].sum(),
