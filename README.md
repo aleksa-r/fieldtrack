@@ -3,6 +3,7 @@
 [![CI](https://github.com/aleksa-r/tractors-telemetry-playground/actions/workflows/ci.yml/badge.svg)](https://github.com/aleksa-r/tractors-telemetry-playground/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fieldtrack.streamlit.app)
 
 **How much of a tractor's day is real field work, and how much is driving between fields?**
 FieldTrack answers that from plain GPS telemetry. It splits every track into *field work*
@@ -12,6 +13,8 @@ summarises hours, kilometres and fuel per machine.
 * No map services, API keys or reverse geocoding: it works offline from latitude / longitude / time.
 * **97 % accurate** on a public benchmark of 90 labelled harvester tracks (1 million GPS points).
 * Web app for non-programmers, CLI, and a small Python API.
+
+**▶ Try it online, no installation: [fieldtrack.streamlit.app](https://fieldtrack.streamlit.app)**
 
 ![Web app](docs/app_screenshot.png)
 
