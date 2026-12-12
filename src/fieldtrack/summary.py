@@ -79,4 +79,4 @@ def field_summary(df: pd.DataFrame, implement_width_m: float | None = None, max_
         "first_seen": g["time"].min(),
         "last_seen": g["time"].max(),
     })
-    return out.reset_index()[cols]
+    return out.rename_axis("field_id").reset_index()[cols]
