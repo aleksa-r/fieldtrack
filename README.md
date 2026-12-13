@@ -1,6 +1,6 @@
 # 🚜 FieldTrack
 
-[![CI](https://github.com/aleksa-r/tractors-telemetry-playground/actions/workflows/ci.yml/badge.svg)](https://github.com/aleksa-r/tractors-telemetry-playground/actions/workflows/ci.yml)
+[![CI](https://github.com/aleksa-r/fieldtrack/actions/workflows/ci.yml/badge.svg)](https://github.com/aleksa-r/fieldtrack/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fieldtrack.streamlit.app)
@@ -21,8 +21,8 @@ summarises hours, kilometres and fuel per machine.
 ## Quick start
 
 ```bash
-git clone https://github.com/aleksa-r/tractors-telemetry-playground.git
-cd tractors-telemetry-playground
+git clone https://github.com/aleksa-r/fieldtrack.git
+cd fieldtrack
 pip install -e ".[app]"              # or: conda env create -f environment.yml
 streamlit run app/streamlit_app.py   # web app: upload a CSV or try the example fleet
 python examples/demo.py              # offline demo on a simulated fleet -> demo_output/
